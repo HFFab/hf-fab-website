@@ -27,6 +27,7 @@ jobs:
       - run: npx playwright install chromium
       - run: npm test
       - run: php -l manager/hf-static/hf-static.php && node scripts/fixture.mjs
+      - run: env -u CI node ops/report-test.mjs
       - run: |
           node scripts/serve.mjs &
           bash scripts/lab.sh http://localhost:4173/

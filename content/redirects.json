@@ -1,0 +1,15 @@
+{
+  "/portfolio/": "/industries/",
+  "/get-a-quote/": "/contact/",
+  "/milling/": "/cnc-machining/",
+  "/machining/": "/cnc-machining/",
+  "/fabrication/": "/welding-fabrication/",
+  "/metal-fabrication/": "/welding-fabrication/",
+  "/waterjet/": "/waterjet-cutting/",
+  "/welding/": "/welding-fabrication/",
+  "/terms-and-conditions/": "/terms-conditions/",
+  "/cad-cam/": "/capabilities/",
+  "/sitemap_index.xml": "/sitemap.xml",
+  "/wp-sitemap.xml": "/sitemap.xml",
+  "/page-sitemap.xml": "/sitemap.xml"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "hf",
+  "version": "1.0.0",
+  "description": "HF Fabrication public website",
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "build": "next build --webpack && node scripts/export.mjs",
+    "check": "tsc --noEmit && eslint components pages public/site.js scripts ops",
+    "package": "node scripts/package.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HFFab/hf-fab-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HFFab/hf-fab-website/issues"
+  },
+  "homepage": "https://github.com/HFFab/hf-fab-website#readme",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "eslint": "^10.17.0",
+    "lighthouse": "^13.9.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  }
+}

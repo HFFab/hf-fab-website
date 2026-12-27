@@ -1,0 +1,342 @@
+[
+  {
+    "id": "6061",
+    "name": "6061 Aluminum",
+    "family": "Aluminum",
+    "type": "6xxx series",
+    "desc": "Versatile aluminum alloy often selected for machined structural and general-purpose components.",
+    "long": "6061 is widely used where a balance of machinability, corrosion resistance, strength and availability is desirable. Temper and product form affect properties; 6061-T6 and T651 are common choices for plate and other product forms.",
+    "tags": ["T6 / T651", "Machining", "General purpose"],
+    "consider": [
+      "Selected temper and stock form",
+      "Required strength and dimensional stability",
+      "Machining / cutting features"
+    ],
+    "temper": "T6 / T651",
+    "common": [
+      ".040",
+      ".063",
+      ".080",
+      ".100",
+      ".125",
+      ".187",
+      ".250",
+      ".313",
+      ".375",
+      ".500",
+      ".625",
+      ".750"
+    ],
+    "source": "https://sendcutsend.com/materials/6061-aluminum/",
+    "property": [
+      "Heat-treatable 6xxx alloy",
+      "Good general-purpose machinability",
+      "Corrosion resistant",
+      "Typical ultimate tensile strength around 45 ksi for 6061-T6; verify product form and specification",
+      "Typical density around 0.0975 lb/in³"
+    ],
+    "use": "Frequently chosen for machine plates, fixtures, brackets, housings and structural components.",
+    "visual": "aluminum"
+  },
+  {
+    "id": "5052",
+    "name": "5052 Aluminum",
+    "family": "Aluminum",
+    "type": "5xxx series",
+    "desc": "Often considered for sheet components that need forming and corrosion resistance.",
+    "long": "5052 is a common aluminum sheet grade with good corrosion resistance and useful forming characteristics. H32 and other tempers differ in strength and formability. It is not automatically interchangeable with 6061.",
+    "tags": ["H32", "Sheet applications", "Corrosion resistance"],
+    "consider": [
+      "Formability requirements",
+      "Sheet thickness and temper",
+      "Any joining and finish requirements"
+    ],
+    "temper": "H32 (common sheet condition)",
+    "common": [
+      ".040",
+      ".063",
+      ".080",
+      ".090",
+      ".100",
+      ".125",
+      ".187",
+      ".250",
+      ".313",
+      ".375",
+      ".500"
+    ],
+    "source": "https://sendcutsend.com/materials/5052-aluminum/",
+    "property": [
+      "Non-heat-treatable 5xxx aluminum",
+      "Strong corrosion resistance",
+      "Common for sheet and enclosure work",
+      "Typically more formable than 6061-T6",
+      "Review temper and thickness for final properties"
+    ],
+    "use": "Often useful for panels, covers, guards, enclosures, and formed sheet components.",
+    "visual": "aluminum"
+  },
+  {
+    "id": "7075",
+    "name": "7075 Aluminum",
+    "family": "Aluminum",
+    "type": "7xxx series",
+    "desc": "Higher-strength aluminum option for applications needing strength-to-weight performance.",
+    "long": "7075 is selected for higher strength in some precision components. Availability, temper, corrosion considerations and joining limitations should be reviewed early.",
+    "tags": ["T6 / T651", "Higher strength", "Machining"],
+    "consider": [
+      "Specified temper",
+      "Corrosion / finish environment",
+      "Joining and service conditions"
+    ],
+    "temper": "T6 / T651",
+    "common": [".125", ".190", ".250"],
+    "source": "https://sendcutsend.com/materials/7075-aluminum/",
+    "property": [
+      "High strength-to-weight ratio",
+      "Heat-treatable 7xxx aluminum",
+      "Machining-friendly in many conditions",
+      "Corrosion protection may be important",
+      "Weldability requires special consideration"
+    ],
+    "use": "Selected for structural machine components and lighter-weight precision parts that need high strength.",
+    "visual": "aluminum"
+  },
+  {
+    "id": "304",
+    "name": "304 Stainless Steel",
+    "family": "Stainless Steel",
+    "type": "Austenitic",
+    "desc": "Broadly used stainless grade for general equipment and corrosion-resistant components.",
+    "long": "304 stainless steel offers a useful balance of corrosion resistance, fabrication behavior and availability. Surface condition, finishing and heat input can matter for the finished part.",
+    "tags": ["General purpose", "Corrosion resistance", "Sheet / plate"],
+    "consider": [
+      "Environment and corrosion exposure",
+      "Surface finish and cleaning",
+      "Weld / cut requirements"
+    ],
+    "temper": "Annealed sheet / plate",
+    "common": [
+      ".030",
+      ".048",
+      ".060",
+      ".074",
+      ".100",
+      ".125",
+      ".187",
+      ".250",
+      ".375",
+      ".500"
+    ],
+    "source": "https://sendcutsend.com/materials/stainless-steel/",
+    "property": [
+      "Austenitic stainless steel",
+      "Good general corrosion resistance",
+      "Commonly specified for formed and welded equipment",
+      "Surface finish and contamination affect corrosion performance",
+      "Not normally hardened by heat treatment"
+    ],
+    "use": "Often used for enclosures, sanitary equipment, kitchen components, guards, and general stainless parts.",
+    "visual": "stainless"
+  },
+  {
+    "id": "316",
+    "name": "316 Stainless Steel",
+    "family": "Stainless Steel",
+    "type": "Austenitic",
+    "desc": "Often selected when a more demanding corrosion environment is expected.",
+    "long": "316 stainless steel includes molybdenum and is commonly considered for certain corrosive environments. Appropriate grade choice still depends on the actual environment, finish and design details.",
+    "tags": ["Corrosion-focused", "Weld / fabrication", "Marine-related uses"],
+    "consider": [
+      "Corrosive media",
+      "Surface condition",
+      "Temperature and welding plan"
+    ],
+    "temper": "Annealed sheet / plate",
+    "common": [".060", ".125", ".187", ".250"],
+    "source": "https://sendcutsend.com/materials/316-stainless-steel/",
+    "property": [
+      "Austenitic stainless steel with molybdenum",
+      "Better resistance to some chloride-rich environments than 304",
+      "Good weldability with appropriate procedures",
+      "Material condition and finish affect performance"
+    ],
+    "use": "Often considered for marine-adjacent, washdown and chemical-service components.",
+    "visual": "stainless"
+  },
+  {
+    "id": "17-4",
+    "name": "17-4 PH Stainless",
+    "family": "Stainless Steel",
+    "type": "Precipitation-hardening",
+    "desc": "Heat-treatable stainless alloy for strength-oriented mechanical components.",
+    "long": "17-4 precipitation-hardening stainless steel can offer high strength after specified heat treatments. Heat treatment condition is integral to the material callout and affects processing.",
+    "tags": ["Heat-treatment condition", "Higher strength", "Machining"],
+    "consider": [
+      "H900 / H1025 / H1150 condition",
+      "Required mechanical properties",
+      "Post-processing requirements"
+    ],
+    "temper": "Specified H-condition",
+    "common": [],
+    "source": "",
+    "property": [
+      "Precipitation-hardening stainless steel",
+      "Heat-treatment condition controls strength",
+      "Higher-strength alternative for some mechanical parts",
+      "Verify specified H900 / H1025 / H1150 condition"
+    ],
+    "use": "Strength-critical components where the material condition is explicitly defined.",
+    "visual": "stainless"
+  },
+  {
+    "id": "a36",
+    "name": "A36 Carbon Steel",
+    "family": "Carbon Steel",
+    "type": "Structural",
+    "desc": "Common general-purpose structural carbon steel for plates and fabricated components.",
+    "long": "A36 carbon steel is commonly used for structural members and fabricated parts where specified structural properties are suitable. Plate thickness, finish and weld requirements should be called out.",
+    "tags": ["Structural", "Plate", "Fabrication"],
+    "consider": [
+      "Plate form and thickness",
+      "Weld code and procedure",
+      "Coating / protection"
+    ],
+    "temper": "Hot rolled structural plate",
+    "common": [".125", ".187", ".250", ".313", ".375", ".500"],
+    "source": "https://sendcutsend.com/materials/mild-steel/",
+    "property": [
+      "Common structural carbon steel",
+      "Weldability depends on specification and process",
+      "Typically requires coating for outdoor corrosion protection",
+      "Mill surface and flatness vary with form"
+    ],
+    "use": "Brackets, gussets, fixtures, bases, supports, and general structural plate.",
+    "visual": "carbon"
+  },
+  {
+    "id": "1018",
+    "name": "1018 Carbon Steel",
+    "family": "Carbon Steel",
+    "type": "Low-carbon",
+    "desc": "Common low-carbon steel for machined parts and general components.",
+    "long": "1018 carbon steel is often selected for machinability and predictable general mechanical behavior. Product form, cold-worked condition and tolerances may influence selection.",
+    "tags": ["Machining", "Bar / plate options", "Low-carbon"],
+    "consider": [
+      "Stock condition",
+      "Machined tolerances",
+      "Corrosion protection"
+    ],
+    "temper": "Specified condition",
+    "common": [".125", ".187", ".250", ".375", ".500"],
+    "source": "https://sendcutsend.com/materials/mild-steel/",
+    "property": [
+      "Low-carbon steel",
+      "Suitable for many general machining tasks",
+      "Cold-finished and hot-rolled forms differ",
+      "Corrosion protection may be necessary"
+    ],
+    "use": "Machine brackets, general components, plates, housings, and other parts.",
+    "visual": "carbon"
+  },
+  {
+    "id": "ar400",
+    "name": "AR400 Wear Plate",
+    "family": "Carbon Steel",
+    "type": "Abrasion-resistant",
+    "desc": "Abrasion-resistant plate considered for wear surfaces and demanding service.",
+    "long": "AR400 designates a wear-resistant steel plate family. Specific chemistry, hardness, cutting and welding considerations vary by supplier and plate specification.",
+    "tags": ["Wear plate", "Abrasion applications", "Plate"],
+    "consider": [
+      "Actual hardness specification",
+      "Cut / weld restrictions",
+      "Fit and wear service"
+    ],
+    "temper": "Supplier-defined wear plate",
+    "common": [".250"],
+    "source": "https://sendcutsend.com/materials/ar400/",
+    "property": [
+      "Wear-resistant plate family",
+      "Hardness controlled by producer specification",
+      "Machining and welding require careful planning",
+      "Chemical composition and hardness vary by grade"
+    ],
+    "use": "Liners, wear strips, buckets and guards in abrasion-prone service.",
+    "visual": "carbon"
+  },
+  {
+    "id": "acetal",
+    "name": "Acetal (Delrin)",
+    "family": "Plastics",
+    "type": "Engineering plastic",
+    "desc": "Engineering thermoplastic frequently used for machined, low-friction components.",
+    "long": "Acetal is often used for dimensionally stable machined plastic components. Part design should account for thermal expansion, tolerance sensitivity and service environment.",
+    "tags": ["Machining", "Low friction", "Engineering plastic"],
+    "consider": [
+      "Operating temperature",
+      "Moisture / environment",
+      "Thermal dimensional changes"
+    ],
+    "temper": "Sheet / plate",
+    "common": [".125", ".270"],
+    "source": "https://sendcutsend.com/materials/delrin/",
+    "property": [
+      "Low friction and wear",
+      "Good machinability",
+      "Dimensionally stable for many plastic parts",
+      "Thermal expansion needs consideration"
+    ],
+    "use": "Bushings, gears, slides, guides and fixtures.",
+    "visual": "plastics"
+  },
+  {
+    "id": "uhmw",
+    "name": "UHMW Polyethylene",
+    "family": "Plastics",
+    "type": "Wear plastic",
+    "desc": "Wear-resistant plastic used for guides, liners, and sliding components.",
+    "long": "UHMW polyethylene is selected for sliding and wear applications, though it can have significant thermal expansion and material movement. Tolerance requirements need review.",
+    "tags": ["Wear surfaces", "Low friction", "Guides / liners"],
+    "consider": [
+      "Tolerance expectations",
+      "Mounting / flatness",
+      "Temperature and loading"
+    ],
+    "temper": "Sheet / plate",
+    "common": [".375", ".500"],
+    "source": "https://sendcutsend.com/materials/uhmw/",
+    "property": [
+      "Very low friction",
+      "Impact and abrasion resistant",
+      "Relatively high thermal expansion",
+      "Movement and dimensional change require review"
+    ],
+    "use": "Wear liners, guides, conveyor components and low-friction pads.",
+    "visual": "plastics"
+  },
+  {
+    "id": "hdpe",
+    "name": "HDPE",
+    "family": "Plastics",
+    "type": "Polyethylene",
+    "desc": "Durable plastic used in various fabricated or machined functional components.",
+    "long": "High-density polyethylene is used for corrosion-resistant and impact-tolerant parts. The design should account for thermal expansion, stiffness and method of attachment.",
+    "tags": ["Durability", "Chemical resistance", "Plastics"],
+    "consider": [
+      "Strength and stiffness",
+      "Thermal expansion",
+      "Mounting requirements"
+    ],
+    "temper": "Sheet / plate",
+    "common": [".187", ".250", ".375", ".500"],
+    "source": "https://sendcutsend.com/materials/hdpe/",
+    "property": [
+      "High impact resistance",
+      "Resists many chemicals and moisture",
+      "Lower stiffness than structural metals",
+      "Thermal expansion and UV grade require review"
+    ],
+    "use": "Machine guards, cutting board components, outdoor panels, fixtures and covers.",
+    "visual": "plastics"
+  }
+]
