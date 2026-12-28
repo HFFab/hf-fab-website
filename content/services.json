@@ -1,0 +1,160 @@
+[
+  {
+    "id": "waterjet",
+    "name": "Waterjet Cutting",
+    "short": "2D profiles in plate and sheet, with geometry and material reviewed for process fit.",
+    "tag": "PROCESS 01",
+    "symbol": "waterjet",
+    "lead": "Profiles cut directly from digital geometry.",
+    "copy": "Abrasive waterjet cutting can be a useful option for plate and sheet profiles, including materials where thermal cutting is not preferred. Edge quality, cut taper, achievable detail, and tolerances are assessed for each job.",
+    "examples": [
+      "Profile cutting from CAD",
+      "Plate and sheet components",
+      "Nested or repeated part quantities",
+      "Secondary operation planning"
+    ],
+    "needed": [
+      "STEP or DXF file / drawing",
+      "Material grade and thickness",
+      "Quantity and critical features",
+      "Tolerance and edge requirements"
+    ],
+    "chips": ["Abrasive waterjet", "Plate / sheet", "Digital geometry"],
+    "note": "Tolerances, maximum envelopes, cut quality, and stock availability are confirmed during quote review.",
+    "slug": "waterjet-cutting",
+    "machine": "OMAX waterjet cutting system",
+    "src": "/images/waterjet.webp",
+    "kind": "HF Fabrication photograph",
+    "alt": "Actual HF Fabrication abrasive waterjet cutting process",
+    "source": "Internal HF Fabrication photography"
+  },
+  {
+    "id": "machining",
+    "name": "CNC Machining",
+    "short": "Milling, holes, threads and secondary features supported by drawing review.",
+    "tag": "PROCESS 02",
+    "symbol": "machining",
+    "lead": "Machined features that complete the part.",
+    "copy": "CNC machining supports milled features, drilling, tapping and additional work that may be required after cutting. Process selection depends on part geometry, material, setup, and access.",
+    "examples": [
+      "Milled pockets and interfaces",
+      "Drilled and reamed features",
+      "Tapped holes and thread requirements",
+      "Countersinks and counterbores"
+    ],
+    "needed": [
+      "Native or neutral CAD and drawing",
+      "Datums and critical dimensions",
+      "Thread and finish specifications",
+      "Quantity and inspection needs"
+    ],
+    "chips": ["CNC milling", "Hole features", "Secondary operations"],
+    "note": "No blanket dimensional accuracy or work-envelope guarantees are made here. Review the drawing for each project.",
+    "slug": "cnc-machining",
+    "machine": "Haas VF-3 CNC milling machine",
+    "src": "/images/machining.webp",
+    "kind": "Representative stock photography",
+    "alt": "Close-up stock photograph of CNC machining a metal workpiece",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-metal-tool-10406128/"
+  },
+  {
+    "id": "welding",
+    "name": "Welding & Fabrication",
+    "short": "Assemblies fixtured for repeatable setups, with applicable code requirements reviewed.",
+    "tag": "PROCESS 03",
+    "symbol": "welding",
+    "lead": "Assemblies built around the drawing.",
+    "copy": "Welded structures and fabricated assemblies can be supported with controlled setup and fixturing. Precision fixture tables provide repeatable locating points during fit-up; finished-weldment tolerances depend on material, design, welding distortion, and the inspection plan.",
+    "examples": [
+      "Fabricated brackets and frames",
+      "Multi-component weldments",
+      "Fixtured assembly and fit-up",
+      "Welding against applicable specifications"
+    ],
+    "needed": [
+      "Assembly and detail drawings",
+      "Joint and weld symbols",
+      "Material / filler / process requirements",
+      "Applicable code, acceptance and inspection clauses"
+    ],
+    "chips": ["AWS D1.1", "AWS D1.2", "AWS D17.1", "NAVSEA review"],
+    "note": "AWS and NAVSEA requirements are code- and contract-specific. Procedure and welder qualification scope, plus any required approvals, must be verified before acceptance. Fixture table flatness is not a finished-weldment tolerance.",
+    "slug": "welding-fabrication",
+    "machine": "Miller Invision 450MPa pulsed MIG welding equipment",
+    "src": "/images/welding.webp",
+    "kind": "Representative stock photography",
+    "alt": "Clear close-up of a welder joining a metal part at a workshop bench",
+    "source": "https://www.pexels.com/photo/close-up-of-metal-welding-process-in-workshop-36522037/"
+  },
+  {
+    "id": "inspection",
+    "name": "Inspection & Quality",
+    "short": "Optical 3D scanning, coordinate measurement and job-specific verification.",
+    "tag": "PROCESS 04",
+    "symbol": "inspection",
+    "lead": "Check the features that matter.",
+    "copy": "Inspection can involve optical scanning, coordinate measurement, dimensional checks, and review of drawing-specific acceptance requirements. Appropriate method, setup and deliverables depend on the task.",
+    "examples": [
+      "3D scan / CAD comparison",
+      "Coordinate measurement",
+      "Selected feature verification",
+      "Drawing and report review"
+    ],
+    "needed": [
+      "Revision-controlled drawing",
+      "Datums and tolerances",
+      "Inspection scope or sampling plan",
+      "Required report format / standards"
+    ],
+    "chips": ["GOM Scan 1", "KEYENCE WM-3500", "ISO 9001"],
+    "note": "Instrument selection, measurement uncertainty, capacity, and reporting obligations must be evaluated for the actual part and inspection method.",
+    "slug": "inspection",
+    "machine": "KEYENCE WM-3500 wide-area coordinate measurement system and GOM Scan 1",
+    "src": "https://www.keyence.com/img/lp/60345/1716490106_1_edit.jpg",
+    "kind": "KEYENCE WM-3500 · manufacturer photo",
+    "alt": "KEYENCE WM-3500 wide-area coordinate measuring machine and handheld probe inspecting a metal part",
+    "source": "https://www.keyence.com/products/3d-measure/cmm/wm/index_pr.jsp"
+  },
+  {
+    "id": "bending",
+    "slug": "bending",
+    "name": "Press Brake Bending",
+    "machine": "Lodge & Shipley 180-ton press brake",
+    "lead": "Formed brackets and bent sheet and plate.",
+    "copy": "A bend changes the length of the flat pattern. Tell us which finished dimensions control fit so we can review the bend sequence, inside radius and tooling clearance.",
+    "examples": ["Formed brackets", "Bent sheet and plate"],
+    "needed": [
+      "Material, temper and thickness",
+      "Inside radius and bend angles",
+      "Finished dimensions and grain direction"
+    ],
+    "note": "Confirm feasibility and inspection requirements during drawing review.",
+    "chips": ["Formed brackets", "Bent sheet and plate"],
+    "tag": "PROCESS 05",
+    "src": "",
+    "alt": "",
+    "kind": "",
+    "short": "A bend changes the length of the flat pattern. Tell us which finished dimensions control fit so we can review the bend sequence, inside radius and tooling clearance."
+  },
+  {
+    "id": "3d-scanning",
+    "slug": "3d-scanning",
+    "name": "Optical 3D Scanning",
+    "machine": "GOM Scan 1",
+    "lead": "Surface geometry capture and cad comparisons.",
+    "copy": "Optical scanning captures visible surfaces for comparison with CAD geometry. Recesses and reflective finishes can affect coverage. Identify the surfaces that matter and how to align the scan to the model.",
+    "examples": ["Surface geometry capture", "CAD comparisons"],
+    "needed": [
+      "Reference model and revision",
+      "Alignment datums",
+      "Requested comparison report"
+    ],
+    "note": "Confirm feasibility and inspection requirements during drawing review.",
+    "chips": ["Surface geometry capture", "CAD comparisons"],
+    "tag": "PROCESS 06",
+    "src": "",
+    "alt": "",
+    "kind": "",
+    "short": "Optical scanning captures visible surfaces for comparison with CAD geometry. Recesses and reflective finishes can affect coverage. Identify the surfaces that matter and how to align the scan to the model."
+  }
+]

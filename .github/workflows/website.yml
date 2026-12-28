@@ -1,0 +1,68 @@
+name: Website
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hf-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check && npm run build
+      - run: npx playwright install chromium
+      - run: npm test
+      - run: php -l manager/hf-static/hf-static.php && node scripts/fixture.mjs
+      - run: node ops/report-test.mjs
+      - run: |
+          node scripts/serve.mjs &
+          bash scripts/lab.sh http://localhost:4173/
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.HF_RELEASES == 'approved'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tested-public-site
+          path: out/
+          retention-days: 1
+  release:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.HF_RELEASES == 'approved'
+    runs-on: ubuntu-latest
+    environment: hf-production
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: tested-public-site
+          path: out
+      - run: node scripts/package.mjs
+        env:
+          HF_SIGNING_KEY: ${{ secrets.HF_SIGNING_KEY }}
+      - run: php scripts/verify.php
+        env:
+          HF_PUBLIC_KEY: ${{ vars.HF_PUBLIC_KEY }}
+      - run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+          gh release create "site-$GITHUB_RUN_ID" release.json --target "$GITHUB_SHA" --title "Website $GITHUB_RUN_ID" --notes "Validated static export $GITHUB_SHA" --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
