@@ -49,6 +49,7 @@ global.fetch = async (url, config) => {
     headers: { "X-HF-Release": "123" },
   });
 };
+globalThis.hfMockRunner = true;
 await import("./report.mjs");
 const file = path.join(dir, fs.readdirSync(dir)[0]);
 const r = JSON.parse(fs.readFileSync(file));

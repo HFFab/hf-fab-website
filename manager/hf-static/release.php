@@ -31,6 +31,12 @@ function validate_bundle($raw,$pin) {
     foreach ($m['redirects'] as $from=>$to) {
         demand(preg_match('~^/[a-z0-9_-]+(?:/|\.xml)$~D',$from) && preg_match('~^/(?:[a-z0-9_-]+/)+$|^/sitemap\.xml$~D',$to) && isset($files[file_path($to)]) && !isset($files[file_path($from)]),'Invalid redirect');
     }
+    foreach ($files as $p=>$html) {
+        if (!str_ends_with($p,'.html')) continue;
+        preg_match_all('~(?:src|href)="(/[^"#? ]*)~',$html,$matches);
+        foreach ($matches[1] as $url)
+            demand(isset($files[file_path($url)]),'Missing linked file');
+    }
     unset($m['files']);
     return [$m,$files];
 }

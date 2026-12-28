@@ -51,6 +51,7 @@ if($argv[1]==='start'){
     $bad=$m;$bad['files'][0]['sha256']=str_repeat('0',64);rejected(signed($bad),'checksum');
     $bad=$m;$bad['files']=[];rejected(signed($bad),'incomplete');
     $bad=$m;$bad['redirects']['/bad/']='//example.com';rejected(signed($bad),'external redirect');
+    $bad=$m;$bad['files']=array_values(array_filter($m['files'],fn($f)=>$f['path']!=='site.css'));rejected(signed($bad),'missing stylesheet');
     $next=json_decode(file_get_contents('/tmp/changed.json'),true);
     change('stage',signed($next));
     ok(state()['active']===1 && state()['candidate']===2,'private stage');

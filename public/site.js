@@ -186,3 +186,23 @@ for (const t of all("button[data-inch]"))
         ? t.dataset.inch
         : String(+(t.dataset.inch * 25.4).toFixed(5));
   };
+
+// Old homepage bookmarks used fragments which never reach the HTTP server.
+if (location.pathname === "/" && !preview) {
+  const route = location.hash.slice(1);
+  const aliases = new Map([
+    ["resources", "learning-center"],
+    ["capabilities/waterjet", "waterjet-cutting"],
+    ["capabilities/machining", "cnc-machining"],
+    ["capabilities/welding", "welding-fabrication"],
+    ["capabilities/inspection", "inspection"],
+  ]);
+  const dest =
+    aliases.get(route) ||
+    (/^(contact|materials|industries|quality|capabilities)$/.test(route)
+      ? route
+      : /^grade\/[a-z0-9-]+$/.test(route)
+        ? route.replace("grade/", "materials/")
+        : "");
+  if (dest) location.replace("/" + dest + "/");
+}

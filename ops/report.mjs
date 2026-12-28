@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import b from "../content/business.json" with { type: "json" };
 const env = process.env;
-if (env.CI || !env.HF_REPORTS)
+if ((env.CI && !globalThis.hfMockRunner) || !env.HF_REPORTS)
   throw Error("Private runner and HF_REPORTS required");
 process.umask(0o077);
 const dir = env.HF_REPORTS;

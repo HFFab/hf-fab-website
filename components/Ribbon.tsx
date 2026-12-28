@@ -5,13 +5,13 @@ export function Header() {
     <header className="site-header">
       <div className="nav-shell wrap">
         <a
-          aria-label="HF Fabrication Custom Manufacturing homepage"
+          aria-label="HF Fabrication Custom Manufacturing"
           className="brand"
           data-route="home"
           href="/"
         >
           <img
-            alt="HF Fabrication logo"
+            alt=""
             className="brand-logo"
             height="294"
             src="/images/logo.webp"
@@ -53,11 +53,11 @@ export function Header() {
         <div className="nav-actions">
           <div className="portal-wrap">
             <a className="portal-btn" data-quote="" href="/contact/">
-              Customer Portal ↗
+              Customer Portal →
             </a>
           </div>
           <button className="btn btn-red" data-quote="">
-            Instant Quote <span>↗</span>
+            Instant Quote <span>→</span>
           </button>
           <button
             aria-expanded="false"
@@ -89,10 +89,10 @@ export function Header() {
           Contact
         </a>
         <a data-quote="" href="/contact/">
-          Customer Portal ↗
+          Customer Portal →
         </a>
         <button className="btn btn-red" data-quote="">
-          Instant Quote ↗
+          Instant Quote →
         </button>
       </div>
     </header>
@@ -230,7 +230,7 @@ export function Home() {
             </p>
             <div className="hero-actions">
               <button className="btn btn-red" data-quote="">
-                Get an Instant Quote <span>↗</span>
+                Get an Instant Quote <span>→</span>
               </button>
               <a
                 className="btn btn-outline"
@@ -374,7 +374,7 @@ export function Home() {
               data-route="materials"
               href="/materials/"
             >
-              Browse all grades <span>↗</span>
+              Browse all grades <span>→</span>
             </a>
           </div>
           <div className="material-strip" id="homeMaterials">
@@ -389,7 +389,7 @@ export function Home() {
                 <p>6061, 5052, 7075</p>
               </div>
               <div className="bottom">
-                Explore grades <span>↗</span>
+                Explore grades <span>→</span>
               </div>
             </a>
             <a
@@ -403,7 +403,7 @@ export function Home() {
                 <p>304, 316, 17-4 PH</p>
               </div>
               <div className="bottom">
-                Explore grades <span>↗</span>
+                Explore grades <span>→</span>
               </div>
             </a>
             <a
@@ -417,7 +417,7 @@ export function Home() {
                 <p>A36, 1018, wear plate</p>
               </div>
               <div className="bottom">
-                Explore grades <span>↗</span>
+                Explore grades <span>→</span>
               </div>
             </a>
             <a
@@ -431,7 +431,7 @@ export function Home() {
                 <p>Acetal, UHMW, HDPE</p>
               </div>
               <div className="bottom">
-                Explore grades <span>↗</span>
+                Explore grades <span>→</span>
               </div>
             </a>
           </div>
@@ -448,7 +448,7 @@ export function Home() {
                 coming in 2027.
               </p>
               <button className="btn btn-white" data-quote="">
-                Open Instant Quote ↗
+                Open Instant Quote →
               </button>
             </div>
             <div>
@@ -462,7 +462,7 @@ export function Home() {
                 data-route="contact"
                 href="/contact/"
               >
-                Discuss your RFQ ↗
+                Discuss your RFQ →
               </a>
             </div>
           </div>
@@ -514,11 +514,11 @@ export function Contact() {
               <div className="contact-lines">
                 <div>
                   <span>EMAIL</span>
-                  <a href={"mailto:" + b.email}>{b.email} ↗</a>
+                  <a href={"mailto:" + b.email}>{b.email} →</a>
                 </div>
                 <div>
                   <span>PHONE</span>
-                  <a href={b.tel}>{b.phone} ↗</a>
+                  <a href={b.tel}>{b.phone} →</a>
                 </div>
                 <div>
                   <span>BUSINESS ADDRESS</span>
@@ -604,11 +604,11 @@ export function Quality() {
                     rel="noopener noreferrer"
                     target="_blank"
                   >
-                    View the photo on KEYENCE's website ↗
+                    View the photo on KEYENCE's website →
                   </a>
                 </div>
               </div>
-              <div className="outline-icon">⌖</div>
+              <div className="outline-icon">◇</div>
               <h3>KEYENCE WM-3500</h3>
               <p>
                 <a
@@ -616,7 +616,7 @@ export function Quality() {
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  See KEYENCE equipment photography ↗
+                  See KEYENCE equipment photography →
                 </a>
               </p>
               <p>
@@ -943,7 +943,7 @@ export function Materials() {
           </p>
           <div className="mat-hero-actions">
             <button className="btn btn-red" data-quote="">
-              Instant Quote ↗
+              Instant Quote →
             </button>
             <span>Already have a drawing? Start here.</span>
           </div>
@@ -971,7 +971,18 @@ export function Materials() {
             </div>
             <div className="mat-directory-controls">
               <label className="mat-search">
-                <span>⌕</span>
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 20 20"
+                  stroke="currentColor"
+                  fill="none"
+                  strokeWidth="2"
+                >
+                  <circle cx="8" cy="8" r="6" />
+                  <path d="m13 13 5 5" />
+                </svg>
                 <input
                   aria-label="Search material grades"
                   id="materialSearch"
@@ -1009,7 +1020,7 @@ export function Materials() {
               </p>
             </div>
             <a className="btn btn-red" data-route="contact" href="/contact/">
-              Ask About a Material ↗
+              Ask About a Material →
             </a>
           </div>
           <p className="mat-material-note">
@@ -1051,7 +1062,7 @@ export function Grade({ grade }: { grade: Grade }) {
             </div>
             <div className="mat-grade-actions">
               <button className="btn btn-red" data-quote="">
-                Instant Quote ↗
+                Instant Quote →
               </button>
               <a
                 className="btn btn-outline"
@@ -1110,7 +1121,7 @@ export function Grade({ grade }: { grade: Grade }) {
                 with HF before ordering.
               </p>
               <button className="btn btn-red" data-quote="">
-                Instant Quote ↗
+                Instant Quote →
               </button>
             </div>
           </div>
@@ -1184,7 +1195,7 @@ export function Grade({ grade }: { grade: Grade }) {
             </p>
           </div>
           <button className="btn btn-red" data-quote="">
-            Get an Instant Quote ↗
+            Get an Instant Quote →
           </button>
         </div>
       </div>

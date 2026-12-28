@@ -46,9 +46,7 @@ for (const p of new Set(["/", ...pages.slice(0, 60)])) {
   checked.add(p);
   if (!/text\/html/.test(r.headers.get("content-type")))
     issues.push(p + " content type");
-  if (
-    /noindex|nofollow/i.test($("meta[name=robots]").attr("content") || "")
-  )
+  if (/noindex|nofollow/i.test($("meta[name=robots]").attr("content") || ""))
     issues.push(p + " robots meta");
   if ($("link[rel=canonical]").attr("href") !== b.url + p)
     issues.push(p + " canonical");

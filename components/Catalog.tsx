@@ -42,7 +42,7 @@ export function Cards({ all = false }) {
           <h3>{c.name}</h3>
           <p>{c.short}</p>
           <span className="card-action">
-            Explore capability <span>↗</span>
+            Explore capability <span>→</span>
           </span>
         </a>
       ))}
@@ -75,7 +75,7 @@ export function Service({ item: c }: { item: Process }) {
               <h1>{c.name}</h1>
               <p>{c.lead}</p>
               <button className="btn btn-red detail-quote" data-quote="">
-                Get an Instant Quote ↗
+                Get an Instant Quote →
               </button>
             </div>
             <Photo item={c} feature />
@@ -83,7 +83,7 @@ export function Service({ item: c }: { item: Process }) {
           <div className="cap-photo-note">
             {c.machine}{" "}
             {c.id === "inspection" && (
-              <a href={c.source}>View equipment on KEYENCE ↗</a>
+              <a href={c.source}>View equipment on KEYENCE →</a>
             )}
           </div>
           <div className="detail-grid">
@@ -217,7 +217,7 @@ export function Catalog({ tabs = false }) {
               ))}
               {m.common.length > 4 ? " …" : ""}
             </span>
-            <span className="mat-card-cta">View material details ↗</span>
+            <span className="mat-card-cta">View material details →</span>
           </span>
         </a>
       ))}
@@ -270,7 +270,7 @@ export function Details({ grade: m, part }: { grade: Grade; part: string }) {
     case "source":
       return (
         <p>
-          {m.source && <a href={m.source}>SendCutSend material reference ↗ </a>}
+          {m.source && <a href={m.source}>SendCutSend material reference → </a>}
           Verify product form and condition before specifying. HF stock and
           pricing are independent.
         </p>
@@ -289,7 +289,7 @@ export function Details({ grade: m, part }: { grade: Grade; part: string }) {
               >
                 <h3>{s.name}</h3>
                 <p>{s.short}</p>
-                <span>Feasibility reviewed per RFQ ↗</span>
+                <span>Feasibility reviewed per RFQ →</span>
               </a>
             ))}
         </>
